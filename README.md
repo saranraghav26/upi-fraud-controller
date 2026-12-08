@@ -1,1 +1,2 @@
-# upi-fraud-controller
+# UPI-Fraud-Detector
+Fake UPI Detector
